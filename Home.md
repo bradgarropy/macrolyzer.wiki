@@ -1,1 +1,1 @@
-GarropyFitness: Home
+GarropyFitness Wiki: Home
